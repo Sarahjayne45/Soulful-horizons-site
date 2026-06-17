@@ -78,6 +78,21 @@ def fetch_videos(api_key, video_ids):
     return out
 
 
+def passes_filters(video, exclude_cats, require_any, exclude_terms):
+    """Return True if a video survives the relevance filters."""
+    snip = video.get("snippet", {})
+    if snip.get("categoryId") in exclude_cats:
+        return False
+    title = snip.get("title", "").lower()
+    if exclude_terms and any(t in title for t in exclude_terms):
+        return False
+    if require_any:
+        text = f'{title} {snip.get("description", "").lower()}'
+        if not any(k in text for k in require_any):
+            return False
+    return True
+
+
 def fetch_channel_subs(api_key, channel_ids):
     subs = {}
     unique = list(dict.fromkeys(channel_ids))
@@ -114,8 +129,21 @@ def main():
     p.add_argument("--order", default="relevance",
                    choices=["relevance", "viewCount", "date", "rating"],
                    help="Search order per term (default relevance = YouTube 'top')")
+    p.add_argument("--exclude-categories", default="",
+                   help="Comma-separated YouTube category IDs to drop "
+                        "(e.g. 10=Music, 1=Film/Animation, 20=Gaming, 23=Comedy)")
+    p.add_argument("--require-any", default="",
+                   help="Comma-separated keywords; keep a video only if its "
+                        "title/description contains at least one (case-insensitive)")
+    p.add_argument("--exclude-terms", default="",
+                   help="Comma-separated keywords; drop a video if its title "
+                        "contains any (case-insensitive)")
     p.add_argument("--json", action="store_true", help="Emit raw JSON of flagged videos")
     args = p.parse_args()
+
+    exclude_cats = {c.strip() for c in args.exclude_categories.split(",") if c.strip()}
+    require_any = [k.strip().lower() for k in args.require_any.split(",") if k.strip()]
+    exclude_terms = [t.strip().lower() for t in args.exclude_terms.split(",") if t.strip()]
 
     api_key = os.environ.get("YOUTUBE_API_KEY")
     if not api_key:
@@ -130,6 +158,8 @@ def main():
     for term in args.terms:
         ids = search_video_ids(api_key, term, args.max, args.order)
         videos = fetch_videos(api_key, ids)
+        videos = [v for v in videos
+                  if passes_filters(v, exclude_cats, require_any, exclude_terms)]
         subs = fetch_channel_subs(api_key, [v["snippet"]["channelId"] for v in videos])
         for v in videos:
             vid = v["id"]

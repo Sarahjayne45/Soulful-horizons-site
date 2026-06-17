@@ -30,8 +30,11 @@ environment variables). Do not attempt to proceed without it.
 
 ## How to run
 
-Use the bundled script. It requires only the Python standard library — no pip
-installs.
+Two bundled scripts, both standard-library only (no pip installs):
+
+### A) Single-topic research — `search_youtube.py`
+
+Ranks the top videos for one topic by view count, with engagement and recency.
 
 ```bash
 python3 .claude/skills/youtube-research/scripts/search_youtube.py "<topic>" [options]
@@ -49,6 +52,31 @@ Options:
                    `long` (>20min).
 - `--region CC`    Two-letter region code (e.g. `US`, `GB`) to bias results.
 - `--json`         Emit raw JSON instead of the formatted table.
+
+### B) Overperformer scan — `find_overperformers.py`
+
+Scans one or more search terms and flags videos that are *punching above their
+channel's weight* — high views relative to the channel's subscriber count. This
+surfaces ideas that resonated beyond an existing audience (a strong signal a
+topic/angle is hot), not just videos from already-huge channels.
+
+```bash
+python3 .claude/skills/youtube-research/scripts/find_overperformers.py "term one" "term two" ... [options]
+```
+
+For each term it pulls the top results, gets each video's view count and its
+channel's subscriber count, computes the **views-to-subscriber ratio**, and
+flags videos that clear both thresholds. Output is one combined table of only
+the flagged videos, sorted by ratio (highest first), deduped across terms.
+
+Options:
+- `--max N`         Results per term (default 20, max 50).
+- `--min-views N`   View floor to flag (default 100000).
+- `--min-ratio R`   Minimum views/subs ratio to flag (default 5 = 5:1).
+- `--order ORDER`   Search order per term (default `relevance` = YouTube "top").
+- `--json`          Emit raw JSON of flagged videos.
+
+Channels that hide their subscriber count are skipped (no meaningful ratio).
 
 ## Workflow
 

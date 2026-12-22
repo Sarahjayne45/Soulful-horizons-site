@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lost yourself? You edited yourself down. Identity Reclamation Coaching for women · Soulful Horizons</title>
+<meta name="description" content="On paper everything's fine and you still don't know who you are anymore. Trauma-informed workbooks and planners now, with courses and group workshops from the new year, for women who got smaller than they were built for.">
+<meta property="og:title" content="Lost yourself? You edited yourself down. · Soulful Horizons">
+<meta property="og:description" content="On paper everything's fine and you still don't know who you are anymore. Identity Reclamation Coaching for women who got smaller than they were built for.">
+<meta property="og:image" content="images/logo.png">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<script>
+/* .live = motion on. Without JS, with reduced motion, or with "Keep it still"
+   pressed, the page falls back to a plain, fully readable static layout. */
+(function(){
+  var saved=null; try{saved=localStorage.getItem('sh-still');}catch(e){}
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var h=document.documentElement; h.classList.add('js');
+  if(saved==='1'||(saved===null&&reduce)){}else{h.classList.add('live');}
+})();
+</script>
+<style>
+:root{
+  --black:#000000;--white:#ffffff;--charcoal:#524f52;--grey:#efefef;--warm:#f7f5f3;
+  --magenta:#d32560;   /* F*CK Staying Silent / front door */
+  --blush:#ecc4c0;     /* Sacred Whispers only */
+  --display:'Playfair Display',Georgia,serif;--body:'Poppins',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--gut:clamp(22px,6vw,104px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:70px}
+html.live{scroll-behavior:smooth}
+body{font-family:var(--body);font-weight:400;font-size:clamp(1rem,.95rem + .25vw,1.125rem);line-height:1.75;color:var(--black);background:var(--warm);overflow-x:clip}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+h1,h2,h3{font-family:var(--display);font-weight:900;letter-spacing:-.03em;line-height:1;text-wrap:balance}
+em{font-style:italic}
+h2 em{font-weight:400}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-80px;z-index:300;background:var(--black);color:var(--white);padding:12px 20px}
+.skip:focus{top:12px}
+.btn{display:inline-block;font-weight:600;text-decoration:none;padding:17px 32px;background:var(--black);color:var(--white);transition:transform .35s var(--ease),background-color .25s,color .25s}
+.btn:active{transform:scale(.97)}
+.btn-m{background:var(--magenta)}
+.link{font-weight:600;text-underline-offset:6px;text-decoration-thickness:2px;padding:8px 0;display:inline-block}
+@media(hover:hover){.btn:hover{transform:scale(1.045)}.link:hover{text-decoration-thickness:4px}}
+
+/* ── nav ── */
+.nav{position:fixed;inset:0 0 auto;z-index:200;display:flex;align-items:center;gap:clamp(16px,2.4vw,34px);padding:14px var(--gut);font-size:.9rem;transition:transform .5s var(--ease),background-color .5s,color .5s;background:var(--warm);color:var(--black)}
+.nav[data-tone=black]{background:var(--black);color:var(--white)}
+.nav[data-tone=magenta]{background:var(--magenta);color:var(--white)}
+.nav[data-tone=white]{background:var(--white)}
+.nav.away:not(:focus-within){transform:translateY(-101%)}
+.logo{font-family:var(--display);font-weight:900;font-size:1.05rem;letter-spacing:-.01em;text-decoration:none;margin-right:auto;white-space:nowrap}
+.nav a:not(.logo){text-decoration:none;font-weight:600;padding:8px 0}
+.nav button{font-weight:600;padding:8px 0;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.menu{border:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--black);color:var(--white);padding:14px var(--gut) 32px;overflow-y:auto}
+.menu[open]{display:flex;flex-direction:column}
+.menu-top{display:flex;justify-content:space-between;align-items:center;font-size:.9rem;min-height:44px}
+.menu-top button{font-weight:600;padding:8px 0;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.menu ul{list-style:none;margin:auto 0}
+.menu li a{display:block;font-family:var(--display);font-size:clamp(1.9rem,min(7vw,9.5vh),5.6rem);line-height:1.16;letter-spacing:-.03em;font-variation-settings:'wght' 400;text-decoration:none;transition:font-variation-settings .45s var(--ease)}
+.menu li a:hover,.menu li a:focus-visible{font-variation-settings:'wght' 900}
+.still-btn{align-self:flex-start;font-size:.95rem;text-decoration:underline;text-underline-offset:6px;padding:8px 0}
+@media(max-width:760px){.nav .wide{display:none}}
+
+/* ── 1. the small website ── */
+.small{background:var(--black);position:relative}
+.stage{position:relative;background:var(--black);color:var(--white);padding:22vh var(--gut) 14vh;overflow:hidden}
+.mini-nav,.mini-btn,.lights,.meter,.hint{display:none}
+.card{font-family:var(--display);font-weight:900;letter-spacing:-.035em;line-height:.98;font-size:clamp(2.9rem,9.4vw,9.5rem);text-wrap:balance;margin-bottom:.45em}
+.card em{font-weight:400;color:var(--magenta)}
+.card.polite{font-weight:400;font-size:clamp(1.3rem,2.4vw,2.2rem);letter-spacing:-.01em;margin-bottom:.8em;text-decoration:line-through;text-decoration-color:var(--magenta);opacity:.75}
+.live .track{height:660vh}
+.live .stage{position:sticky;top:0;height:100vh;height:100svh;padding:0;background:var(--warm)}
+.live .site{position:absolute;inset:0;background:var(--white);color:var(--black);transform-origin:50% 50%;transform:scale(.2);will-change:transform;outline:5px solid var(--black)}
+.live .lights{display:block;position:absolute;inset:0;background:var(--black);opacity:0}
+.live .mini-nav{display:flex;justify-content:space-between;position:absolute;inset:0 0 auto;padding:4vmin 5vmin;font-family:var(--display);font-weight:900;font-size:max(3.6vmin,24px)}
+.live .mini-nav span+span{font-family:var(--body);font-weight:300}
+.live .mini-btn{display:block;position:absolute;left:50%;bottom:13%;transform:translateX(-50%);border:5px solid var(--black);padding:.7em 1.4em;font-size:max(3.4vmin,24px);line-height:1.2;white-space:nowrap}
+.live .card{position:absolute;inset:0;margin:0;display:grid;place-content:center;text-align:center;padding:0 5vw;opacity:0;will-change:transform,opacity;font-size:clamp(3.2rem,min(10.6vw,19vh),13rem)}
+.live .card>span{max-width:12ch;margin:auto}
+.live .card.polite{font-size:clamp(3rem,8.4vw,9rem);text-decoration:none;letter-spacing:-.02em}
+.live .card.polite>span{max-width:none}
+.strike{background:linear-gradient(var(--magenta),var(--magenta)) 0 56%/0% .09em no-repeat}
+.live .meter{display:block;position:absolute;left:var(--gut);bottom:clamp(20px,4vh,40px);z-index:3;max-width:23ch;line-height:1.4;font-size:.98rem;color:var(--black);transition:color .5s}
+.meter b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(2.6rem,5vw,4.6rem);line-height:1;margin-bottom:.12em;letter-spacing:-.04em;font-variant-numeric:lining-nums tabular-nums}
+.live .hint{display:block;position:absolute;right:var(--gut);bottom:clamp(20px,4vh,40px);z-index:3;text-align:right;color:var(--black);transition:color .5s;line-height:1.4;font-size:.98rem}
+.stage.dark .meter,.stage.dark .hint{color:var(--white)}
+.hint a{font-weight:600;text-underline-offset:6px;display:inline-block;padding:8px 0}
+
+/* Sarah, full height. The cutout is cropped on its right and lower-left edges,
+   so it must stay flush right and hang ~12% off the bottom. */
+.roar{position:relative;height:100vh;margin:12vh calc(var(--gut)*-1) -14vh;background:var(--magenta);color:var(--white);overflow:hidden}
+.live .roar{position:absolute;inset:0;height:auto;margin:0;z-index:4;transform:translateY(101%);will-change:transform}
+.roar p{position:absolute;left:var(--gut);top:50%;transform:translateY(-50%);font-family:var(--display);font-weight:900;font-size:min(13.5vw,27vh);line-height:.84;letter-spacing:-.05em}
+.roar p em{font-weight:400}
+.roar p span{display:block}
+.roar img{position:absolute;right:0;bottom:-13vh;height:112vh;width:112vh;max-width:none;display:block;filter:grayscale(1) contrast(1.05)}
+@media(max-aspect-ratio:1/1){
+  .roar p{top:9%;transform:none;font-size:23vw}
+  .roar img{width:118vw;height:118vw;bottom:-14vw}
+}
+.hello{background:var(--black);color:var(--white);padding:12vh var(--gut) 20vh}
+.hello p{font-family:var(--display);font-size:clamp(1.5rem,3vw,2.7rem);line-height:1.34;max-width:30ch;margin-left:auto;letter-spacing:-.01em}
+.hello p+p{font-family:var(--body);font-size:1.05rem;line-height:1.8;max-width:52ch;margin-top:32px;letter-spacing:0}
+
+/* ── 2. recognition ── */
+.fine{background:var(--warm);padding:20vh var(--gut) 10vh}
+.fine h2{font-size:clamp(2.7rem,8vw,8.2rem);max-width:13ch}
+.fine h2 span{display:block;font-size:.42em;font-weight:400;letter-spacing:-.02em;line-height:1.15;margin-top:.5em}
+.fine-body{display:grid;grid-template-columns:repeat(12,1fr);gap:7vh 24px;margin-top:12vh}
+.fine-body p{max-width:46ch}
+.fine-body p:nth-child(1){grid-column:1/6}
+.fine-body p:nth-child(2){grid-column:6/12;max-width:56ch}
+.fine-body p:nth-child(3){grid-column:3/9;font-family:var(--display);font-size:clamp(1.5rem,2.6vw,2.4rem);line-height:1.35;max-width:32ch}
+.gone{margin-top:16vh;font-family:var(--display);line-height:1}
+.gone small{display:block;font-size:clamp(1.3rem,2.3vw,2rem);line-height:1.4;max-width:34ch;margin-bottom:.8em}
+.gone strong{font-weight:900;font-size:15.4vw;letter-spacing:-.05em;white-space:nowrap;display:block;margin-left:-.04em}
+.gone strong i{font-style:normal;display:inline-block}
+
+/* ── 3. unediting ── */
+.unedit{background:var(--white);padding:18vh var(--gut) 16vh}
+.unedit-head{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end;margin-bottom:9vh}
+.unedit h2{grid-column:1/9;font-size:clamp(2.6rem,6.6vw,6.6rem)}
+.unedit-head p{grid-column:9/13;max-width:34ch}
+.line{border-top:2px solid var(--black)}
+.line:last-of-type{border-bottom:2px solid var(--black)}
+.line button{display:flex;width:100%;gap:28px;align-items:baseline;justify-content:space-between;padding:clamp(20px,3vh,34px) 0;font-family:var(--display);font-size:clamp(1.45rem,3.4vw,3.1rem);line-height:1.2;letter-spacing:-.015em;color:var(--charcoal)}
+.line .said{background:linear-gradient(var(--magenta),var(--magenta)) 0 58%/0% .1em no-repeat;transition:background-size .8s var(--ease),opacity .6s}
+.line .do{font-family:var(--body);font-weight:600;font-size:.95rem;letter-spacing:0;color:var(--magenta);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px;flex:none}
+.meant{display:grid;grid-template-rows:1fr}
+.js .meant{grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .9s var(--ease),visibility 0s .9s}
+.meant>div{overflow:hidden}
+.meant p{font-family:var(--display);font-weight:900;font-size:clamp(2.5rem,8.2vw,8.4rem);letter-spacing:-.04em;line-height:.98;padding:.06em 0 .42em;text-wrap:balance}
+.js .meant p{opacity:0;transform:translateY(.3em) scale(.9);transform-origin:0 100%;transition:opacity .6s,transform 1s var(--ease)}
+.line.on .said{background-size:100% .1em;opacity:.7}
+.line.on .meant{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .9s var(--ease),visibility 0s}
+.line.on .meant p{opacity:1;transform:none}
+html.js:not(.live) .line *{transition:none!important}
+.unedit-foot{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;margin-top:36px;min-height:60px}
+.unedit-foot p{font-family:var(--display);font-size:clamp(1.3rem,2vw,1.8rem);line-height:1.35}
+html:not(.js) .unedit-foot button,html:not(.js) .line .do{display:none}
+
+/* ── 4. definition ── */
+.adapted{background:var(--black);color:var(--white);padding:22vh var(--gut) 20vh}
+.adapted h2{font-size:clamp(3rem,11.4vw,13rem);line-height:.92}
+.adapted h2 span{display:block}
+.adapted h2 em{color:var(--magenta);display:block;text-align:right}
+.adapted-body{margin:13vh 0 0 auto;max-width:62ch;display:grid;gap:1.7em}
+.adapted-body .big{font-family:var(--display);font-size:clamp(1.6rem,2.9vw,2.6rem);line-height:1.3;letter-spacing:-.01em}
+
+/* ── 5. the doors ── */
+.doors{position:relative;background:var(--black)}
+.doors-intro{background:var(--white);padding:18vh var(--gut) 12vh;display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end}
+.doors-intro h2{grid-column:1/8;font-size:clamp(2.8rem,7vw,7rem)}
+.doors-intro p{grid-column:8/13;max-width:44ch}
+.door{padding:15vh var(--gut) 12vh;overflow:hidden;position:relative}
+.loud{background:var(--black);color:var(--white)}
+.quiet{background:var(--warm);color:var(--black)}
+.door .word{font-family:var(--display);line-height:.8;white-space:nowrap;display:block;user-select:none}
+.loud .word{font-weight:900;letter-spacing:-.05em;color:var(--magenta);font-size:29vw}
+.quiet .word{font-style:italic;font-weight:400;letter-spacing:-.02em;color:var(--blush);font-size:36vw}
+.door-text{max-width:460px;margin-top:9vh}
+.door h3{font-size:clamp(1.6rem,2.3vw,2.2rem);margin-bottom:18px}
+.quiet h3{font-weight:400}
+.door-text p{margin-bottom:18px;font-size:1rem}
+.door .inside{font-size:.94rem;opacity:.86}
+.quiet .btn{background:var(--blush);color:var(--black)}
+.loud .btn{background:var(--magenta)}
+.seam{display:none}
+@media(min-width:900px){
+  .js .doors-split{position:relative;height:100vh;min-height:860px}
+  .js .door{position:absolute;inset:0;padding:0}
+  .js .loud{z-index:2;clip-path:inset(0 calc(100% - var(--s,50%)) 0 0)}
+  .js .door .word{position:absolute;left:0;right:0;top:3%;height:44%;display:flex;align-items:center;justify-content:center}
+  .js .door .word b{font-weight:inherit;display:block}
+  .js .door-text{position:absolute;bottom:6%;margin:0;width:min(36vw,520px);transition:opacity .4s}
+  .js .loud .door-text{left:var(--gut)}
+  .js .quiet .door-text{right:var(--gut)}
+  .js .door.shut .door-text{opacity:0;visibility:hidden}
+  .js .seam{display:block;position:absolute;z-index:5;top:0;bottom:0;left:var(--s,50%);width:84px;margin-left:-42px;cursor:ew-resize;touch-action:pan-y}
+  .seam::before{content:"";position:absolute;inset:0 auto 0 50%;width:2px;margin-left:-1px;background:var(--white)}
+  .seam span{position:absolute;top:63%;left:50%;width:84px;height:84px;margin:-42px;border-radius:50%;background:var(--white);color:var(--black);display:grid;place-content:center;font-weight:600;font-size:.9rem;transition:transform .35s var(--ease)}
+  .seam:hover span,.seam.drag span{transform:scale(1.12)}
+  .seam:focus-visible{outline:0}.seam:focus-visible span{outline:3px solid var(--black);outline-offset:-8px}
+  .doors-split.glide{--dur:.9s}
+  .doors-split.glide .loud{transition:clip-path .9s var(--ease)}
+  .doors-split.glide .seam{transition:left .9s var(--ease)}
+}
+
+/* ── 6. the box ── */
+.box{background:var(--white);padding:22vh var(--gut) 20vh;overflow:hidden}
+.box-wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:center}
+.box-art{grid-column:1/8;position:relative;height:min(46vw,560px);display:grid;place-items:center}
+.box-art::before{content:"";width:min(21vw,260px);aspect-ratio:1;border:5px solid var(--magenta);position:relative;z-index:1}
+.box-art h2{position:absolute;font-size:clamp(4rem,19vw,22rem);line-height:.78;letter-spacing:-.055em;text-align:center}
+.box-art h2 span{display:block}
+.box-text{grid-column:8/13}
+.box-text h3{font-size:clamp(1.7rem,2.7vw,2.6rem);line-height:1.12;margin-bottom:26px}
+.box-text p{margin-bottom:20px;max-width:46ch}
+.row{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;margin-top:32px}
+
+/* ── 7. Sarah ── */
+.sarah{background:var(--warm);padding:20vh var(--gut) 18vh}
+.sarah h2{font-size:clamp(2.6rem,7.4vw,7.6rem);max-width:14ch}
+.sarah-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-top:11vh;align-items:start}
+.sarah-photo{grid-column:1/6;position:sticky;top:90px}
+.sarah-photo img{display:block;width:100%;max-height:78vh;object-fit:cover;object-position:50% 20%;filter:grayscale(1)}
+.sarah-copy{grid-column:7/13;display:grid;gap:1.6em;max-width:60ch}
+.sarah-grid.no-photo .sarah-photo{display:none}
+.sarah-copy blockquote{font-family:var(--display);font-style:italic;font-size:clamp(1.6rem,2.8vw,2.5rem);line-height:1.32;margin:.5em 0}
+.sarah-copy h3{font-size:clamp(1.8rem,3.2vw,3rem);margin-top:1em;line-height:1.08}
+.creds{list-style:none;border-top:2px solid var(--black)}
+.creds li{border-bottom:1px solid var(--charcoal);padding:13px 0;font-size:.98rem;line-height:1.5}
+
+/* ── 8. the work ── */
+.work{background:var(--magenta);color:var(--white);padding:19vh var(--gut) 17vh}
+.work>h2{font-size:clamp(1.7rem,3vw,2.8rem);font-weight:400;line-height:1.2;max-width:24ch;margin-bottom:9vh}
+.work article{display:grid;grid-template-columns:repeat(12,1fr);gap:18px 24px;align-items:end;padding-bottom:9vh}
+.work article:last-child{padding:0}
+.work h3{grid-column:1/9;font-size:clamp(2.9rem,8.8vw,9.4rem);line-height:.9}
+.work article:nth-of-type(2) h3{grid-column:5/13;text-align:right;order:2}
+.work p{grid-column:9/13;max-width:42ch;font-size:1.05rem}
+.work article:nth-of-type(2) p{grid-column:1/5}
+
+/* ── 9. Amra ── */
+.said-so{background:var(--white);padding:20vh var(--gut)}
+.said-so p{max-width:48ch}
+.said-so blockquote{font-family:var(--display);font-size:clamp(1.9rem,5vw,5rem);line-height:1.1;letter-spacing:-.025em;margin:7vh 0 4vh;max-width:21ch;text-indent:-.42em}
+.said-so cite{font-style:normal;font-weight:600}
+
+/* ── 10. next ── */
+.next{background:var(--warm);padding:18vh var(--gut) 16vh}
+.next h2{font-size:clamp(2.8rem,8vw,8.4rem);max-width:12ch}
+.next-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:7vh 24px;margin-top:10vh}
+.next-a{grid-column:1/7}.next-b{grid-column:8/13}
+.next h3{font-size:clamp(1.6rem,2.6vw,2.5rem);line-height:1.12;margin-bottom:22px}
+.next p{margin-bottom:20px;max-width:50ch}
+
+/* ── 11. join ── */
+.join{background:var(--black);color:var(--white);padding:20vh var(--gut) 12vh}
+.then{font-family:var(--display);font-size:clamp(1.3rem,2.3vw,2rem);line-height:1.4;max-width:31ch}
+.join h2{font-size:clamp(3.4rem,14.6vw,18rem);line-height:.86;letter-spacing:-.05em;margin:.18em 0 .6em -.04em}
+.join h2 em{color:var(--magenta)}
+.join-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:40px 24px;align-items:start}
+.join-grid>div:first-child{grid-column:1/6}
+.join-grid h3{font-size:clamp(1.6rem,2.6vw,2.4rem);line-height:1.15;margin-bottom:20px}
+.join-form{grid-column:7/13;min-height:120px}
+
+footer{background:var(--black);color:var(--white);padding:9vh var(--gut) 40px;font-size:.96rem}
+.foot{display:flex;flex-wrap:wrap;gap:40px 7vw;padding-bottom:7vh}
+.foot>p{font-family:var(--display);font-size:1.4rem;line-height:1.35;max-width:22ch;margin-right:auto}
+.foot h3{font-family:var(--body);font-weight:600;font-size:.96rem;letter-spacing:0;margin-bottom:10px;line-height:1.5}
+.foot ul{list-style:none}
+.foot li a{display:inline-block;padding:5px 0;text-decoration:none}
+.foot li a:hover{text-decoration:underline;text-underline-offset:5px}
+.base{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between;border-top:1px solid var(--charcoal);padding-top:24px;font-size:.88rem}
+
+/* cookie banner (sh-cookie-consent.js brings its own beige; this keeps it on brand) */
+#sh-consent-banner{background:var(--charcoal)!important;color:var(--white)!important;font:400 .88rem/1.5 var(--body)!important;padding:14px var(--gut)!important;border:0!important;gap:14px 28px!important}
+#sh-consent-banner .sh-consent-text,#sh-consent-banner a{color:var(--white)!important}
+#sh-consent-banner .sh-consent-btn{font:600 .88rem/1.4 var(--body)!important;letter-spacing:0!important;text-transform:none!important;border-radius:0!important;min-height:44px;background:var(--white)!important;color:var(--black)!important;border:0!important}
+body:has(#sh-consent-banner.sh-consent-visible) .live-lift{transform:translateY(-84px)}
+.live-lift{transition:transform .5s var(--ease),color .5s!important}
+@media(max-width:640px){body:has(#sh-consent-banner.sh-consent-visible) .live-lift{opacity:0;visibility:hidden}}
+
+@media(max-width:640px){.live .mini-btn{bottom:25%}}
+.join .ml-embedded p,.join .ml-embedded .ml-form-embedBody p{color:var(--white)!important}
+@media(max-width:359px){.live .meter{max-width:13ch}}
+@media(max-width:899px){
+  .unedit-head,.doors-intro,.box-wrap,.sarah-grid,.next-grid,.join-grid,.work article,.fine-body{display:block}
+  .fine-body p+p,.join-form,.next-b{margin-top:44px}
+  .unedit-head p,.doors-intro p{margin-top:26px}
+  .fine,.unedit,.adapted,.doors-intro,.box,.sarah,.work,.said-so,.next,.join{padding-top:13vh;padding-bottom:12vh}
+  .line button{display:block}
+  .line .do{display:block;margin-top:8px}
+  .line .said{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .box-art{height:92vw}.box-art::before{width:42vw}.box-art h2{font-size:38vw}
+  .box-text{margin-top:30px}
+  .sarah-photo{position:static;margin-bottom:44px}
+  .work article:nth-of-type(2) h3{text-align:left}
+  .work h3{margin-bottom:22px}
+  .said-so blockquote{text-indent:0}
+  .live .card{font-size:clamp(3.2rem,16.4vw,8rem)}
+  .live .card.polite{font-size:14vw}
+  .live .card.polite>span{max-width:8ch}
+  .live .mini-nav{font-size:5.4vw}.live .mini-btn{font-size:6vw}
+  .live .track{height:570vh}
+  .live .hint{max-width:15ch}.live .meter{max-width:17ch}
+  #hintText{display:none}.hint br{display:none}
+}
+
+/* ── 3D layer (sh-3d.js). Everything here only applies once WebGL is confirmed. ── */
+.gl-track,.flat-off{display:none}
+.live .flinch{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+.live .stage{perspective:1400px}
+.gl #world,.gl-face #pieces{display:block;position:relative}
+.gl #world{height:760vh;background:var(--black)}
+.gl-face #pieces{height:420vh;background:var(--warm)}
+.gl-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.gl-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.gl-face .gone{display:none}
+.pc{position:absolute;left:var(--gut);z-index:2;font-family:var(--display);pointer-events:none}
+#pc1{top:26vh;font-size:clamp(1.3rem,2.3vw,2.1rem);line-height:1.38;max-width:22ch;text-shadow:0 0 8px var(--warm),0 0 3px var(--warm),0 0 14px var(--warm)}
+#pc2{top:calc(26vh + 13vw);font-weight:900;font-size:10.4vw;letter-spacing:-.05em;line-height:1;margin-left:-.04em;opacity:0}
+#pc3{top:50%;transform:translateY(-50%);font-weight:900;font-size:clamp(2.4rem,6.3vw,7.4rem);letter-spacing:-.04em;line-height:.95;max-width:7.5ch;opacity:0}
+.wc{position:absolute;z-index:2;left:0;right:0;text-align:center;color:var(--white);font-family:var(--display);pointer-events:none;padding:0 var(--gut);text-wrap:balance}
+#wc1{bottom:6vh;font-size:clamp(1.15rem,1.9vw,1.7rem)}#wc1 span{background:var(--black);padding:.45em .9em;display:inline-block}
+#wc2,#wc3{top:7vh;font-weight:900;font-size:clamp(2.6rem,min(6.2vw,12vh),7.4rem);letter-spacing:-.04em;line-height:.95}
+#wc2 span,#wc3 span{display:block;max-width:19ch;margin:auto}
+#wc3{color:var(--white)}
+#wc4{top:clamp(26px,6vh,64px);font-weight:900;font-size:clamp(2rem,4.4vw,4.4rem);letter-spacing:-.035em;line-height:1}
+#wc4 em{font-weight:400}
+.go{position:absolute;z-index:3;color:var(--white);text-decoration:none;visibility:hidden}
+.go:focus-visible{outline-offset:12px}
+.go span{position:absolute;top:calc(100% + 16px);left:50%;transform:translateX(-50%);width:max-content;max-width:min(300px,44vw);text-align:center;font-size:.98rem;line-height:1.45;background:var(--black);padding:11px 18px 13px}
+.go b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(1.15rem,1.7vw,1.6rem);line-height:1.15;margin-bottom:5px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+#goQuiet b{font-weight:400;font-style:italic}
+#veil{position:absolute;inset:0;z-index:5;opacity:0;pointer-events:none}
+/* in 3D the flat split door becomes the plain "what's inside" panel */
+.gl .doors-intro,.gl .seam,.gl .door .word{display:none!important}
+.gl .doors-split{height:auto!important;min-height:0!important;display:grid;grid-template-columns:1fr 1fr}
+.gl .door{position:static!important;clip-path:none!important;padding:12vh var(--gut)!important}
+.gl .door-text{position:static!important;width:auto!important;max-width:470px;opacity:1!important;visibility:visible!important}
+.gl .quiet .door-text{margin-left:auto}
+@media(max-width:899px){
+  .gl .doors-split{grid-template-columns:1fr}
+  .gl .quiet .door-text{margin-left:0}
+  #pc1{top:11vh}#pc2{top:calc(11vh + 31vw);font-size:16.4vw}#pc3{top:11vh;transform:none;font-size:13vw;max-width:9ch}
+  .gl #world{height:640vh}.gl-face #pieces{height:360vh}
+  .go span{font-size:.85rem;padding:9px 12px 11px}#wc2,#wc3{top:12vh}#wc2 span,#wc3 span{max-width:12ch}
+}
+</style>
+
+<!-- Google Analytics 4: consent-gated via sh-cookie-consent.js -->
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{'analytics_storage':'denied'});
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CWYPCMSJ0P"></script>
+<script>gtag('js',new Date());gtag('config','G-CWYPCMSJ0P');</script>
+<!-- MailerLite Universal -->
+<script>
+(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+.push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+ml('account','2323459');
+</script>
+</head>
+<body>
+<a class="skip" href="#two-doors">Skip to the two doors</a>
+
+<nav class="nav" id="nav" data-tone="warm" aria-label="Main">
+  <a class="logo" href="index.html">Soulful Horizons.</a>
+  <a class="wide" href="about.html">About</a>
+  <a class="wide" href="store.html">Shop</a>
+  <a class="wide" href="#join">Join the list</a>
+  <button type="button" id="menuBtn" aria-haspopup="dialog">Menu</button>
+</nav>
+
+<dialog class="menu" id="menu" aria-label="Menu">
+  <div class="menu-top"><a class="logo" href="index.html">Soulful Horizons.</a><button type="button" id="menuClose">Close</button></div>
+  <ul>
+    <li><a href="about.html">About</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="fss.html">F*CK Staying Silent</a></li>
+    <li><a href="sacred-whispers.html">Sacred Whispers</a></li>
+    <li><a href="compassionate-entrepreneur.html">Planners &amp; Tools</a></li>
+    <li><a href="store.html">Shop</a></li>
+    <li><a href="work-with-me.html">Work With Me</a></li>
+    <li><a href="#join">Join the list</a></li>
+  </ul>
+  <button type="button" class="still-btn" data-still>Keep it still</button>
+</dialog>
+
+<main>
+<!-- 1. A website that arrives at 4% of the screen, apologising -->
+<section class="small" data-tone="black" id="small">
+  <h1 class="sr">You didn't lose yourself. You edited yourself down. Identity Reclamation Coaching for women, with Sarah Howard.</h1>
+  <div class="track" id="track">
+    <div class="stage" id="stage">
+      <div class="flinch" id="flinch"><div class="site" id="site" aria-hidden="true">
+        <div class="mini-nav"><span>Soulful Horizons.</span><span>(sorry)</span></div>
+        <div class="mini-btn">only if you've got time</div>
+        <div class="lights" id="lights"></div>
+        <p class="card polite"><span>Sorry to bother you.</span></p>
+        <p class="card polite"><span>It's probably nothing.</span></p>
+        <p class="card polite"><span><span class="strike" id="strike">I'm fine. Honestly.</span></span></p>
+        <p class="card"><span>You were never meant to be <em>this small.</em></span></p>
+        <p class="card"><span>You are not too much.</span></p>
+        <p class="card"><span>You didn't lose yourself.</span></p>
+        <p class="card"><span>You <em>edited</em> yourself down.</span></p>
+      </div></div>
+      <p class="meter live-lift" aria-hidden="true"><b id="pct">4%</b><span id="pctText">of your screen. This website didn't want to be a nuisance.</span></p>
+      <p class="hint live-lift"><span id="hintText">Scroll. Let it take up room.</span><br><a href="#two-doors">Skip to the doors</a></p>
+      <div class="roar" id="roar">
+        <p><span>Hear</span><span>her</span><em>roar.</em></p>
+        <img id="her" src="Sarah-5.png" width="1000" height="1000" alt="Sarah Howard, hands in her hair, mouth wide open, laughing">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hello" data-tone="black">
+  <p>Soulful Horizons is Identity Reclamation Coaching for women whose lives got smaller than they were built for.</p>
+  <p>Workbooks and planners now, courses and group workshops from the new year. Online from Wolverhampton, wherever you are. I'm Sarah Howard, and this is the front door.</p>
+</section>
+
+<!-- 2. Recognition -->
+<section class="fine" data-tone="warm">
+  <h2>She looks like she's coping just fine. <span>That's exactly the problem.</span></h2>
+  <div class="fine-body">
+    <p>On paper, everything's fine. You're good at your job. The kids are sorted. Nothing is technically wrong, and you'd feel ridiculous saying otherwise out loud. So you don't.</p>
+    <p>But when your idea gets taken in a meeting, you say nothing, because speaking up feels like making a scene. You say yes before you've checked whether you meant it, and resent it the whole way through. You feel guilty when you want something for yourself. And somewhere between the school run and the emails and the knowing-what-everyone-needs, you stopped being able to answer the question <strong>what do you actually like?</strong></p>
+    <p>You're not depressed. You're flat. You're tired in a way sleep doesn't touch. And underneath the tired, if you're honest, <strong>you're angry,</strong> about things that look far too small to be angry about.</p>
+  </div>
+  <p class="gone"><small>You've spent years making yourself easy to manage. Somewhere in the middle of all of it, you</small><strong id="gone">disappeared.</strong></p>
+</section>
+
+<!-- 2b. Sarah in pieces (3D; replaces the paragraph above when WebGL is on) -->
+<section class="gl-track" id="pieces" data-tone="warm">
+  <div class="gl-stage"><canvas aria-hidden="true"></canvas>
+    <p class="pc" id="pc1">You've spent years making yourself easy to manage. Somewhere in the middle of all of it, you</p>
+    <p class="pc" id="pc2">disappeared.</p>
+    <p class="pc" id="pc3">Every piece of you is still here.</p>
+  </div>
+</section>
+
+<!-- 3. Unediting: tap the polite version, get the original back -->
+<section class="unedit" data-tone="white" id="unedit">
+  <div class="unedit-head">
+    <h2>Here's what you said. Now put back what you meant.</h2>
+    <p>Five sentences, all edited for other people's comfort. Tap one and undo it.</p>
+  </div>
+  <div id="lines">
+    <div class="line"><button type="button" aria-expanded="false" aria-controls="m1"><span><span class="said">“No, it's fine, you go ahead.”</span></span><span class="do">Unedit</span></button><div class="meant" id="m1"><div><p>That was my idea.</p></div></div></div>
+    <div class="line"><button type="button" aria-expanded="false" aria-controls="m2"><span><span class="said">“Yes, of course! Happy to.”</span></span><span class="do">Unedit</span></button><div class="meant" id="m2"><div><p>No.</p></div></div></div>
+    <div class="line"><button type="button" aria-expanded="false" aria-controls="m3"><span><span class="said">“I don't mind. Whatever everyone else wants.”</span></span><span class="do">Unedit</span></button><div class="meant" id="m3"><div><p>I do mind. I just forgot I was allowed.</p></div></div></div>
+    <div class="line"><button type="button" aria-expanded="false" aria-controls="m4"><span><span class="said">“I'm just a bit tired.”</span></span><span class="do">Unedit</span></button><div class="meant" id="m4"><div><p>I'm angry.</p></div></div></div>
+    <div class="line"><button type="button" aria-expanded="false" aria-controls="m5"><span><span class="said">“Sorry, is it me?”</span></span><span class="do">Unedit</span></button><div class="meant" id="m5"><div><p>Usually, it isn't.</p></div></div></div>
+  </div>
+  <div class="unedit-foot"><p id="tally" aria-live="polite">That's unediting. It's also the whole job.</p><button type="button" class="btn btn-m" id="all">Unedit the lot</button></div>
+</section>
+
+<!-- 4. Definition -->
+<section class="adapted" data-tone="black">
+  <h2 id="swell"><span>Nothing is wrong with you.</span> <em>You adapted.</em></h2>
+  <div class="adapted-body">
+    <p>For years you made yourself easier to manage, for everyone else's comfort. Every bit of it made sense at the time. Add it up over twenty years and the life you're living now is a smaller one than you were built for. That isn't a failure. It's an edit.</p>
+    <p class="big">Identity Reclamation Coaching is the work of unediting.</p>
+    <p>Not becoming someone new. Not a redesigned life in thirty days. It's building back the capacity to take up room: to know what you want before anyone asks, to say no without eight paragraphs of justification, to hold your position when someone pushes. The reclaiming happens in you first. Your life follows.</p>
+    <p>Whether you've come from a corporate career that slowly took the voice out of you, from a marriage that did, from a relationship that controlled you, or from the good-girl rules you were handed before you could read, you're in the right place. You don't need a label to be here.</p>
+  </div>
+</section>
+
+<!-- 5. Inside the box, out to the horizon, and the two doors (3D) -->
+<div id="two-doors"></div>
+<section class="gl-track" id="world" data-tone="black">
+  <div class="gl-stage"><canvas aria-hidden="true"></canvas>
+    <p class="wc" id="wc1"><span>This is the box you were handed.</span></p>
+    <p class="wc" id="wc2"><span>The problem was never you. It was the box.</span></p>
+    <p class="wc" id="wc3"><span>The horizon was there all along.</span></p>
+    <h2 class="wc" id="wc4">Choose what <em>today</em> can hold.</h2>
+    <a class="go" id="goLoud" href="fss.html"><span><b>The loud door</b>F*CK Staying Silent</span></a>
+    <a class="go" id="goQuiet" href="sacred-whispers.html"><span><b>The quiet door</b>Sacred Whispers</span></a>
+    <div id="veil"></div>
+  </div>
+</section>
+<section class="doors" id="inside" data-tone="white">
+  <div class="doors-intro">
+    <h2>Choose what <em>today</em> can hold.</h2>
+    <p>Everything here comes through one of two doors. You're not choosing a personality. You're choosing what you've got in you today, and most women use both, in whatever order they arrive.</p>
+  </div>
+  <div class="doors-split" id="split">
+    <div class="door loud" id="loud">
+      <span class="word" aria-hidden="true"><b>LOUD</b></span>
+      <div class="door-text">
+        <h3>F*CK Staying Silent. The loud door.</h3>
+        <p>For when you're done, you're angry, and you want to actually do something about it. Fair warning: it's the one with the swearing.</p>
+        <p class="inside">Inside: The Good Girl Workbook, £12.49. Free workbooks. Courses from the new year. The book, when it lands.</p>
+        <a class="btn" href="fss.html">Go to F*CK Staying Silent</a>
+      </div>
+    </div>
+    <div class="door quiet" id="quiet">
+      <span class="word" aria-hidden="true"><b>quiet</b></span>
+      <div class="door-text">
+        <h3>Sacred Whispers. The quiet door.</h3>
+        <p>For when something's felt wrong for a long time, you've got very good at not saying so, and you need to understand it before you decide anything. Nobody here will ask you to call it by a name you're not ready for.</p>
+        <p class="inside">Inside: Returning to Yourself, £9.99. Why We Stay, £15.99. Free workbooks. Small group workshops from the new year.</p>
+        <a class="btn" href="sacred-whispers.html">Go to Sacred Whispers</a>
+      </div>
+    </div>
+    <div class="seam" id="seam" role="slider" tabindex="0" aria-label="How loud is today?" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="Half loud, half quiet"><span>drag</span></div>
+  </div>
+</section>
+
+<!-- 6. The Box -->
+<section class="box" data-tone="white">
+  <div class="box-wrap">
+    <div class="box-art"><h2><span>The</span><span>Box</span></h2></div>
+    <div class="box-text">
+      <h3>Four pages. No call. Nobody phones you afterwards.</h3>
+      <p>Most women open The Box first. The problem was never you. It was the box you were handed, and everything you folded down to fit inside it.</p>
+      <p>It's a short workbook, it's free, and it's yours in about thirty seconds. Put your email in and the download lands on the page. You'll get the occasional straight-talking letter from me as well, and you can leave that any time.</p>
+      <div class="row"><a class="btn btn-m" href="workbook-the-box.html">Take The Box</a><a class="link" href="store.html">See all the free workbooks</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Sarah -->
+<section class="sarah" data-tone="warm">
+  <h2>I know what it costs to keep <em>holding it together.</em></h2>
+  <div class="sarah-grid" id="sarahGrid">
+    <div class="sarah-photo"><img src="images/sarah.JPG" loading="lazy" alt="Sarah Howard, founder of Soulful Horizons" onerror="document.getElementById('sarahGrid').classList.add('no-photo')"></div>
+    <div class="sarah-copy">
+      <p>I came to this work the hard way. My life didn't just change. It fell apart. And what I discovered in the rebuilding was something no textbook could have given me: I walked both of these pathways myself. I did the Sacred Whispers work first. The understanding, the making-sense-of-it, the slow and quiet putting-back-together. And then I arrived at the F*CK Staying Silent stage. The what now. The choosing something more, on purpose, out loud.</p>
+      <p>Before all of this, I was an accountant. I understand the world the women I write for live in: the professional pressure, the performance, the exhausting act of being very competent while quietly falling apart. I went back to university because I wanted the academic rigour to sit properly alongside the lived experience. Everything I make has both in it.</p>
+      <blockquote>I'm not here to fix you. You don't need fixing. I'm here to help you remember that you already know what you want. You've just spent a very long time being talked out of it.</blockquote>
+      <ul class="creds">
+        <li>Master's in Psychology and Counselling Studies, Birmingham City University</li>
+        <li>Identity Reclamation Coach, trauma-informed practice</li>
+        <li>Former chartered accountant, 10+ years in corporate finance</li>
+        <li>Lived experience of coercive control and rebuilding from nothing</li>
+      </ul>
+      <h3>Why learn from me, when the internet's full of free advice?</h3>
+      <p>Because you don't need more encouragement. You need someone trained in the actual psychology of what's happened to you, who has lived it from both sides, and who'll tell you the truth even when it's not what sells.</p>
+      <p>Here's what you get from everything I make. <strong>Tools you'll still be using in ten years.</strong> A way of reading your own patterns before they run you. Words for the guilt, so it stops deciding for you. It's all built so you don't need me, because you'll know how to coach your own life. That was the point.</p>
+      <p><a class="link" href="about.html">Read my story</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. The work -->
+<section class="work" data-tone="magenta">
+  <h2>The things that have been keeping you quiet, and what we do about them.</h2>
+  <article><h3>The Good Girl Rules</h3><p>Be agreeable. Don't make a fuss. Keep everyone comfortable. Say sorry first. You absorbed these before you knew they were rules. The work is naming them, understanding where they came from, and working out what to do instead of following them.</p></article>
+  <article><h3>The Invisible Dynamics</h3><p>The patterns at home and at work that leave you feeling small without being able to explain exactly why, the ones that have you asking “is it me?” We name those too. Usually it isn't you.</p></article>
+  <article><h3>Taking Up Room</h3><p>Learning to say what you actually think. Ask for what you actually need. Stop softening every opinion with an apology. This is the practical, ongoing work of becoming someone who stops disappearing.</p></article>
+</section>
+
+<!-- 9. Testimonial -->
+<section class="said-so" data-tone="white">
+  <p>I'm early in this, and I'm not going to pretend there are hundreds of these. There aren't yet. Here's what one of the women who has sat in the room said afterwards.</p>
+  <blockquote>“The session felt natural and really relaxed, not scripted at all. Her patience and empathy stood out the most. She's a natural at this.”</blockquote>
+  <cite>Amra</cite>
+</section>
+
+<!-- 10. Next -->
+<section class="next" data-tone="warm">
+  <h2>Start tonight, or start <em>in company.</em></h2>
+  <div class="next-grid">
+    <div class="next-a">
+      <h3>Tonight: something you can actually use this week</h3>
+      <p>Workbooks for the patterns that keep you quiet, and Something, Not Everything: planners and tools for women holding it all together.</p>
+      <div class="row"><a class="btn" href="store.html">Visit the shop</a><a class="link" href="mailto:sarah@soulfulhorizons.co.uk">Email me a question first</a></div>
+    </div>
+    <div class="next-b">
+      <h3>From the new year: courses and group workshops</h3>
+      <p>I'm not taking on one-to-one coaching right now. The work is moving into short online courses and small group workshops: the same frameworks, the same honesty, and more women in the room. Turns out hearing someone else say the thing you thought was only you does half the work.</p>
+      <p>Dates and prices go to the list first. <a class="link" href="#join">Join the list</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 11. Join: the bookend -->
+<section class="join" data-tone="black" id="join">
+  <p class="then" id="then">This website could have kept itself small and apologised for the bother.</p>
+  <h2>Take up <em>room.</em></h2>
+  <div class="join-grid">
+    <div>
+      <h3>Not ready for any of that? Stay in the room anyway.</h3>
+      <p>The Uprising. Honest words about the things nobody says out loud, in your inbox when they're ready. No toxic positivity. No performing healing. No schedule. You'll hear first about courses and group workshops, and you can be on this list for a year and never buy a thing.</p>
+    </div>
+    <div class="join-form"><div class="ml-embedded" data-form="biVJp4"></div></div>
+  </div>
+</section>
+</main>
+
+<footer data-tone="black">
+  <div class="foot">
+    <p>For women who are done being quiet about the things that matter.</p>
+    <div><h3>Pathways</h3><ul>
+      <li><a href="fss.html">F*CK Staying Silent</a></li>
+      <li><a href="sacred-whispers.html">Sacred Whispers</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="work-with-me.html">Work With Me</a></li></ul></div>
+    <div><h3>Shop</h3><ul>
+      <li><a href="store.html">The Shop</a></li>
+      <li><a href="compassionate-entrepreneur.html">Planners &amp; Tools</a></li>
+      <li><a href="store.html#fss-shelf">F*CK Staying Silent shelf</a></li>
+      <li><a href="store.html#sw-shelf">Sacred Whispers shelf</a></li></ul></div>
+    <div><h3>Connect</h3><ul>
+      <li><a href="https://www.instagram.com/soulfulhorizons.co" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.tiktok.com/@soulful_horizons.co.uk" target="_blank" rel="noopener">TikTok</a></li>
+      <li><a href="https://www.youtube.com/@soulful_horizons" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="https://www.facebook.com/SoulfulHorizons" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="https://www.linkedin.com/in/sarah-howard-979153203" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="about.html">About Sarah</a></li>
+      <li><a href="mailto:sarah@soulfulhorizons.co.uk">Contact</a></li></ul></div>
+  </div>
+  <div class="base">
+    <span>© 2026 Soulful Horizons. All rights reserved. <a href="Privacy.html">Privacy</a> · <a href="Cookie-Policy.html">Cookies</a></span>
+    <button type="button" data-still>Keep it still</button>
+    <span>See farther. Feel deeper. Live true.</span>
+  </div>
+</footer>
+
+<script src="sh-cookie-consent.js"></script>
+<script src="sh-3d.js" defer></script>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)}, root=document.documentElement;
+  var live=root.classList.contains('live');
+  var clamp=function(v){return v<0?0:v>1?1:v}, seg=function(p,a,b){return clamp((p-a)/(b-a))};
+  var ease=function(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
+
+  /* menu */
+  var menu=$('menu');
+  $('menuBtn').onclick=function(){menu.showModal()};
+  $('menuClose').onclick=function(){menu.close()};
+  menu.querySelectorAll('a').forEach(function(a){a.onclick=function(){menu.close()}});
+
+  /* motion on/off, remembered */
+  document.querySelectorAll('[data-still]').forEach(function(b){
+    b.textContent=live?'Keep it still (turn the motion off)':'Turn the motion on';
+    b.onclick=function(){try{localStorage.setItem('sh-still',live?'1':'0')}catch(e){} scrollTo(0,0); location.reload();};
+  });
+
+  /* in 3D, "skip to the doors" goes past the box to the doors themselves */
+  document.querySelectorAll('a[href="#two-doors"]').forEach(function(a){a.addEventListener('click',function(e){
+    if(!root.classList.contains('gl'))return;
+    e.preventDefault();var w=$('world');
+    scrollTo({top:w.getBoundingClientRect().top+scrollY+(w.offsetHeight-innerHeight)*.9,behavior:'instant'});var tries=0;(function grab(){var d=$('goLoud');d.focus({preventScroll:true});if(document.activeElement!==d&&tries++<40)setTimeout(grab,50)})();
+  })});
+
+  /* unediting */
+  var lines=[].slice.call(document.querySelectorAll('.line')),tally=$('tally'),all=$('all');
+  function count(){
+    var n=lines.filter(function(l){return l.classList.contains('on')}).length;
+    tally.textContent=n===0?'Nobody\'s watching. Go on.':n<5?n+' of 5 put back.':"That's unediting. It's also the whole job.";
+    all.textContent=n===5?'Put them all back':'Unedit the lot';
+  }
+  function set(l,on){
+    l.classList.toggle('on',on);
+    var b=l.querySelector('button'); b.setAttribute('aria-expanded',on);
+    b.querySelector('.do').textContent=on?'Undo':'Unedit';
+  }
+  lines.forEach(function(l){l.querySelector('button').onclick=function(){set(l,!l.classList.contains('on'));count()}});
+  all.onclick=function(){
+    var on=lines.some(function(l){return !l.classList.contains('on')});
+    lines.forEach(function(l,i){setTimeout(function(){set(l,on);count()},live?i*140:0)});
+  };
+  count();
+
+  /* doors */
+  var split=$('split'),seam=$('seam'),loud=$('loud'),quiet=$('quiet'),pos=50;
+  function door(v){
+    pos=Math.max(4,Math.min(96,v));
+    split.style.setProperty('--s',pos+'%');
+    loud.classList.toggle('shut',pos<41);quiet.classList.toggle('shut',pos>59);
+    var r=Math.round(pos);
+    seam.setAttribute('aria-valuenow',r);
+    seam.setAttribute('aria-valuetext',r>59?'Mostly loud':r<41?'Mostly quiet':'Half loud, half quiet');
+  }
+  function glide(v){if(live){split.classList.add('glide')}door(v)}
+  seam.addEventListener('pointerdown',function(e){split.classList.remove('glide');seam.classList.add('drag');seam.setPointerCapture(e.pointerId)});
+  seam.addEventListener('pointermove',function(e){if(!seam.classList.contains('drag'))return;var r=split.getBoundingClientRect();door((e.clientX-r.left)/r.width*100)});
+  ['pointerup','pointercancel'].forEach(function(t){seam.addEventListener(t,function(){seam.classList.remove('drag')})});
+  seam.addEventListener('keydown',function(e){
+    var k={ArrowLeft:-8,ArrowDown:-8,ArrowRight:8,ArrowUp:8}[e.key];
+    if(k){e.preventDefault();glide(pos+k)}
+    if(e.key==='Home'){e.preventDefault();glide(4)} if(e.key==='End'){e.preventDefault();glide(96)}
+  });
+  door(50);
+  /* set both giant words to exactly the same width so they collide at the seam */
+  function fit(){
+    [loud,quiet].forEach(function(d){
+      var b=d.querySelector('.word b'),w=d.querySelector('.word');
+      w.style.fontSize='';
+      if(innerWidth<900){return}
+      w.style.fontSize='200px';
+      var k=Math.min(innerWidth*.9/b.offsetWidth*200, split.offsetHeight*(d===loud?.5:.47));
+      w.style.fontSize=k+'px';
+    });
+  }
+
+  /* the disappearing word */
+  var gone=$('gone'),letters=[];
+  if(live){
+    var t=gone.textContent; gone.setAttribute('aria-label',t); gone.setAttribute('role','text'); gone.textContent='';
+    t.split('').forEach(function(c){var i=document.createElement('i');i.textContent=c;i.setAttribute('aria-hidden','true');gone.appendChild(i);letters.push(i)});
+  }
+
+  /* scroll */
+  var nav=$('nav'),track=$('track'),stage=$('stage'),site=$('site'),lights=$('lights'),strike=$('strike'),roar=$('roar'),her=$('her');
+  var cards=[].slice.call(site.querySelectorAll('.card')),toned=[].slice.call(document.querySelectorAll('section[data-tone],footer[data-tone]'));
+  var pct=$('pct'),pctText=$('pctText'),hintText=$('hintText'),swell=$('swell'),lastY=scrollY,s0=.2,queued=false;
+  /* in, out: when each card is on screen, as a fraction of the track */
+  var T=[[-1,.12],[.13,.24],[.25,.42],[.5,.62],[.63,.74],[.75,.85],[.87,2]];
+  function start(){
+    s0=innerWidth<900?.44:.2;
+    if(live)$('then').textContent='When you got here, this website was taking up '+Math.round(s0*s0*100)+'% of your screen and apologising for it.';
+  }
+  function frame(){
+    queued=false;
+    var vh=innerHeight,y=scrollY,r=track.getBoundingClientRect();
+    nav.classList.toggle('away',y>lastY&&y>120); if(Math.abs(y-lastY)>4||y<120)lastY=y;
+    var tone='black';
+    toned.forEach(function(s){var b=s.getBoundingClientRect();if(b.top<=30&&b.bottom>30)tone=s.dataset.tone});
+    if(live){
+      var raw=clamp(-r.top/(r.height-vh)),p=clamp(raw/.84),up=seg(raw,.83,.94),dark=seg(p,.44,.51);
+      if(r.bottom>0){
+        var s=s0+(1-s0)*ease(seg(p,.06,.44));
+        site.style.transform='scale('+s.toFixed(4)+')';
+        site.style.outlineColor=s>.985?'transparent':'';
+        lights.style.opacity=dark;
+        site.style.color=dark>.5?'#ffffff':'#000000';
+        stage.classList.toggle('dark',dark>.5);
+        strike.style.backgroundSize=(ease(seg(p,.33,.4))*100)+'% .09em';
+        cards.forEach(function(c,i){
+          var a=seg(p,T[i][0],T[i][0]+.035),z=seg(p,T[i][1]-.03,T[i][1]),o=Math.min(a,1-z),g=seg(p,T[i][0],T[i][1]);
+          c.style.opacity=o; c.style.visibility=o?'visible':'hidden';
+          c.style.transform=i<3?'none':'translateY('+((1-a)*5-z*4)+'vh) scale('+(i===4?.8+g*.55:.94+g*.08)+')';
+          if(i===4)c.style.fontVariationSettings="'wght' "+Math.round(400+500*g);
+        });
+        roar.style.transform='translateY('+((1-ease(up))*101)+'%)';
+        her.style.transform='translateY('+((1-ease(seg(raw,.85,.97)))*28)+'%)';
+        var n=Math.round(s*s*100);
+        pct.textContent=n+'%';
+        pctText.textContent=n<30?"of your screen. This website didn't want to be a nuisance.":n<100?'of your screen, and counting.':'of your screen. It won\'t be apologising again.';
+        hintText.textContent=p<.4?'Scroll. Let it take up room.':'Keep going.';
+      }
+      if(tone==='black'&&r.bottom>30){if(dark<.5)tone=p>.36?'white':'warm';else if(up>.95)tone='magenta'}
+      var g=gone.getBoundingClientRect(),q=clamp((vh-g.top)/(vh+g.height));
+      letters.forEach(function(l,i){
+        var d=i*.018,out=seg(q,.2+d,.32+d),back=seg(q,.5+d,.62+d);
+        l.style.opacity=1-out*.94+back*.94;
+      });
+      var w=swell.getBoundingClientRect(),k=seg(vh-w.top,vh*.1,vh*.85);
+      swell.firstElementChild.style.fontVariationSettings="'wght' "+Math.round(400+500*k);
+    }
+    nav.dataset.tone=tone;
+  }
+  function ask(){if(!queued){queued=true;requestAnimationFrame(frame)}}
+  addEventListener('scroll',ask,{passive:true});
+  addEventListener('resize',function(){start();fit();ask()},{passive:true});
+  start();fit();frame();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){fit();ask()});
+})();
+</script>
+</body>
+</html>

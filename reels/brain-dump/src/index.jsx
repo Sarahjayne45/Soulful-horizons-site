@@ -155,7 +155,7 @@ const Reel = () => {
   const lift = t > 7.9 ? (1 - home) * 0.8 : Math.sin(Math.min(grab, 1) * Math.PI) + leave;
 
   /* words */
-  const count = [...LEFT, ...RIGHT].filter((_, i) => t >= startOf(i)).length;
+  const count = Math.max(1, [...LEFT, ...RIGHT].filter((_, i) => t >= startOf(i)).length);
   const today = [...LEFT, ...RIGHT].filter((s) => s.endsWith("|T")).length;
   const hookOut = ramp(t, [1.4, 1.75]);
   const pill = ramp(t, [2.0, 2.35], out) * (1 - ramp(t, [7.95, 8.2]));
@@ -163,7 +163,7 @@ const Reel = () => {
   const bump = 1 + 0.07 * Math.max(0, 1 - Math.abs(t - 5.68) / 0.16);
   const end = (d) => { const k = ramp(t, [8.3 + d, 8.8 + d], out); return {opacity: k, translate: `0px ${mix(36, 0, k)}px`}; };
   const glow = Math.max(1 - push, back);
-  const stack = {position: "absolute", left: 0, top: 0, width: W, height: H, transformOrigin: "0 0"};
+  const stack = {position: "absolute", left: 0, top: 0, width: W, height: H, transformOrigin: "0 0", outline: "1px solid transparent"};
   const thick = mix(18, 30, up);
   const shift = (dx, dy) => plane(quad.map(([x, y]) => [x + dx, y + dy])).css;
   const eyebrow = {display: "inline-block", font: "600 36px/1.25 Poppins", letterSpacing: ".1em", color: PINK, borderBottom: "4px solid", paddingBottom: 13};
@@ -171,7 +171,7 @@ const Reel = () => {
   return (
     <AbsoluteFill style={{background: "#eee", overflow: "hidden", color: INK}}>
       <Photo zoom={1 + 0.004 * t + 0.14 * up} blur={up * 13} dim={1 - 0.1 * up} />
-      <AbsoluteFill style={{opacity: glow, background: "radial-gradient(ellipse 900px 620px at 36% 25%,#fffaf7e6 35%,#fffaf700 100%)"}} />
+      <AbsoluteFill style={{opacity: glow, background: "radial-gradient(ellipse 860px 500px at 30% 22%,#fffaf7e6 35%,#fffaf700 100%)"}} />
 
       <div style={{...stack, transform: shift(8, 44), background: "#32000f", filter: "blur(28px)", opacity: 0.55}} />
       <div style={{...stack, transform: shift(-3, thick + 8), background: "#32000f", filter: "blur(7px)", opacity: 0.45}} />

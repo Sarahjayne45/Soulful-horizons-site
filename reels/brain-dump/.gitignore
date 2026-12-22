@@ -1,0 +1,4 @@
+node_modules
+out/*
+!out/brain-dump-reel.mp4
+!out/brain-dump-cover.jpg

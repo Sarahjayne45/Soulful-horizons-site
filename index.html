@@ -323,7 +323,7 @@ ml('account','2323459');
   <a class="wide" href="about.html">About</a>
   <a class="wide" href="store.html">Shop</a>
   <a class="wide" href="#join">Join the list</a>
-  <button type="button" class="wake" data-still>Turn the motion on</button>
+  <button type="button" class="wake" data-still>Add motion</button>
   <button type="button" id="menuBtn" aria-haspopup="dialog">Menu</button>
 </nav>
 
@@ -569,7 +569,7 @@ ml('account','2323459');
 
   /* motion on/off, remembered */
   document.querySelectorAll('[data-still]').forEach(function(b){
-    b.textContent=live?'Keep it still (turn the motion off)':'Turn the motion on';
+    if(!b.classList.contains('wake'))b.textContent=live?'Keep it still (turn the motion off)':'Turn the motion on';
     b.onclick=function(){try{localStorage.setItem('sh-still',live?'1':'0')}catch(e){} scrollTo(0,0); location.reload();};
   });
 

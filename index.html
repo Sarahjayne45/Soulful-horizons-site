@@ -66,7 +66,9 @@ h2 em{font-weight:400}
 .menu li a{display:block;font-family:var(--display);font-size:clamp(1.9rem,min(7vw,9.5vh),5.6rem);line-height:1.16;letter-spacing:-.03em;font-variation-settings:'wght' 400;text-decoration:none;transition:font-variation-settings .45s var(--ease)}
 .menu li a:hover,.menu li a:focus-visible{font-variation-settings:'wght' 900}
 .still-btn{align-self:flex-start;font-size:.95rem;text-decoration:underline;text-underline-offset:6px;padding:8px 0}
-@media(max-width:760px){.nav .wide{display:none}}
+.nav .wake{display:none;white-space:nowrap}
+html.js:not(.live) .nav .wake{display:block}
+@media(max-width:760px){.nav .wide{display:none}.nav{gap:14px}.nav .wake{font-size:.8rem}}
 
 /* ── 1. the small website ── */
 .small{background:var(--black);position:relative}
@@ -321,6 +323,7 @@ ml('account','2323459');
   <a class="wide" href="about.html">About</a>
   <a class="wide" href="store.html">Shop</a>
   <a class="wide" href="#join">Join the list</a>
+  <button type="button" class="wake" data-still>Turn the motion on</button>
   <button type="button" id="menuBtn" aria-haspopup="dialog">Menu</button>
 </nav>
 
